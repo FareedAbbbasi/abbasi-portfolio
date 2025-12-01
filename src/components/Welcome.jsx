@@ -34,11 +34,11 @@ const setUpTextHover = (container, type) => {
   };
 
   const handleMouseMove = (e) => {
-    const { left } = container.getBoundingClientRect(); // 🔥 FIXED
+    const { left } = container.getBoundingClientRect(); 
 
     const mouseX = e.clientX - left;
     letters.forEach((letter) => {
-      const { left: l, width: w } = letter.getBoundingClientRect(); // 🔥 FIXED
+      const { left: l, width: w } = letter.getBoundingClientRect(); 
 
       const distance = Math.abs(mouseX - (l - left + w / 2));
       const intensity = Math.exp(-(distance ** 2) / 2000);
