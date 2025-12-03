@@ -3,8 +3,10 @@ import { dockApps } from "#constants";
 import React, { useRef } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
+import useWindowStore from "#store/window";
 
 const Dock = () => {
+    const {openWindow, closeWindow, windows} = useWindowStore();
     const dockRef = useRef(null);
 
     useGSAP(() => {
@@ -55,9 +57,22 @@ const Dock = () => {
             dock.removeEventListener("mouseleave", resetIcons);
         };
     }, []);
-    // const toggleApp = (app) => { 
-    //     // ToDO implment open window Logic
-    // };
+    const toggleApp = (app) => { 
+        if (!app.canOpen) return;
+
+        const window = windows[app.id];
+
+        if (!window) {
+            console.error(`window not found for app: ${app.id}`)
+            return;
+        }
+
+        if (window.isOpen) {
+            closeWindow(app.id)
+        } else {
+            openWindow(app.id)
+        }
+    };
     return (
         <section id="dock">
             <div ref={dockRef} className="dock-container">
