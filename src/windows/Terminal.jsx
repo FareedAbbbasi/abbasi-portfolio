@@ -13,7 +13,7 @@ const Terminal = () => {
       </div>
       <div className="techstack">
         <p>
-            <span className="font-bold">Abbasi % </span>
+            <span className="font-bold">Fareed Abbas % </span>
             show tech stack
         </p>
         <div className="label">
@@ -31,14 +31,11 @@ const Terminal = () => {
                             <li key={i}>
                                 {item}
                                 {i < items.length -1 ? ",": ""}
-                                </li>
+                            </li>
                         ))}
                     </ul>
                 </li>
-            ))
-
-            }
-
+            ))}
         </ul>
 
         <div className="footnote">
@@ -51,6 +48,7 @@ const Terminal = () => {
                 Render time: 6ms
             </p>
         </div>
+
       </div>
     </>
   );
@@ -59,3 +57,4 @@ const Terminal = () => {
 const TerminalWindow = WindowWrapper(Terminal, "terminal")
 
 export default TerminalWindow;
+

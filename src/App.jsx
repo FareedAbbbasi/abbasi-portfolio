@@ -2,9 +2,7 @@ import gsap from 'gsap';
 import { Draggable } from 'gsap/Draggable';
 gsap.registerPlugin(Draggable)
 import { Navbar, Welcome, Dock} from '#components';
-import { Terminal } from '#windows';
-
-
+import {Resume, Sarfari, Terminal, Finder, Text, ImageWindow, Contact} from '#windows';
 
 const App = () => {
     return (
@@ -12,7 +10,14 @@ const App = () => {
             <Navbar />
             <Welcome />
             <Dock />
+
             <Terminal />
+            <Sarfari />
+            <Resume />
+            <Finder />
+            <Text/>
+            <ImageWindow/>
+            <Contact />
         </main>
     );
 };

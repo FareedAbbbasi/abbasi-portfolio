@@ -63,7 +63,6 @@ const setUpTextHover = (container, type) => {
 const Welcome = () => {
   const titleRef = useRef(null);
   const subTitleRef = useRef(null);
-  console.log(titleRef)
 
   useGSAP(() => {
     const titleCleanup = setUpTextHover(titleRef.current, "title");
