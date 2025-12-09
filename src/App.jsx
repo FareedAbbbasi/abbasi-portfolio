@@ -2,7 +2,7 @@ import gsap from 'gsap';
 import { Draggable } from 'gsap/Draggable';
 gsap.registerPlugin(Draggable)
 import {Navbar, Welcome, Dock, Home} from '#components';
-import {Resume, Sarfari, Terminal, Finder, Text, ImageWindow, Contact} from '#windows';
+import {Resume, Sarfari, Terminal, Finder, Text, Image, Contact} from '#windows';
 import Photos from "#windows/Photos.jsx";
 
 const App = () => {
@@ -17,7 +17,7 @@ const App = () => {
             <Resume />
             <Finder />
             <Text/>
-            <ImageWindow/>
+            <Image/>
             <Contact />
             <Photos />
             <Home />
