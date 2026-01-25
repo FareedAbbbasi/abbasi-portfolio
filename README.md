@@ -12,13 +12,13 @@ Designed to showcase my projects, skills, and experience with a **windowed UI ex
 ---
 
 ## 📸 Screenshots
-![image1](/screenshot/s1.png)
-![image2](/screenshot/s2.png)
-![image3](/screenshot/s3.png)
-![image4](/screenshot/s4.png)
-![image5](/screenshot/s5.png)
-![image6](/screenshot/s6.png)
-![image7](/screenshot/s7.png)
+![image1](./public/screenshot/s1.png)
+![image2](./public/screenshot/s2.png)
+![image3](./public/screenshot/s3.png)
+![image4](./public/screenshot/s4.png)
+![image5](./public/screenshot/s5.png)
+![image6](./public/screenshot/s6.png)
+![image7](./public/screenshot/s7.png)
 
 
 ## ✨ Features
