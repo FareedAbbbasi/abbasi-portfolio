@@ -19,7 +19,7 @@ const Resume = () => {
            <h2>Resume.pdf</h2>
 
            <a
-               href="/files/resume.pdf"
+               href="/files/fareed-abbas-resume-v1.pdf"
                download
                className="cursor-pointer"
                title="Download resume"
@@ -27,7 +27,7 @@ const Resume = () => {
                <Download className="icon"/>
            </a>
        </div>
-       <Document file="files/resume.pdf">
+       <Document file="files/fareed-abbas-resume-v1.pdf">
            <Page
                pageNumber={1}
                renderTextLayer
